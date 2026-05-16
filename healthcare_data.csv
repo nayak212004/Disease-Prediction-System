@@ -1,0 +1,21 @@
+Patient_ID,Age,Gender,Symptoms,Blood_Pressure,Sugar_Level,Cholesterol,Medical_History,Disease
+101,45,Male,Fever;Cough;Headache,High,Normal,High,None,Flu
+102,62,Female,Chest Pain;Shortness of Breath,High,High,High,Diabetes,Heart Disease
+103,23,Female,Fever;Fatigue,Normal,Normal,Normal,None,Flu
+104,55,Male,Cough;Chest Pain,Normal,High,High,Hypertension,Heart Disease
+105,34,Female,Headache;Fatigue,Normal,Normal,High,None,Flu
+106,71,Male,Chest Pain;Fatigue,High,High,High,Heart Disease,Heart Disease
+107,29,Female,Fever;Cough,Normal,Normal,Normal,None,Flu
+108,50,Male,Shortness of Breath;Chest Pain,High,Normal,High,Hypertension,Heart Disease
+109,41,Female,Fever;Headache,High,Normal,Normal,None,Flu
+110,58,Male,Chest Pain;Shortness of Breath,High,High,High,Diabetes,Heart Disease
+111,38,Male,Cough;Fatigue,Normal,Normal,Normal,Asthma,Flu
+112,67,Female,Chest Pain;Fatigue,High,High,High,None,Heart Disease
+113,22,Male,Fever;Headache,Normal,Normal,Normal,None,Flu
+114,60,Female,Shortness of Breath;Chest Pain,High,Normal,High,Hypertension,Heart Disease
+115,48,Male,Cough;Fever;Fatigue,Normal,Normal,High,None,Flu
+116,65,Male,Chest Pain;Shortness of Breath,High,High,Normal,Diabetes,Heart Disease
+117,27,Female,Fever;Fatigue,Normal,Normal,Normal,None,Flu
+118,53,Female,Chest Pain;Cough,Normal,Normal,High,None,Heart Disease
+119,31,Male,Headache;Fever,High,Normal,Normal,None,Flu
+120,74,Female,Chest Pain;Shortness of Breath,High,High,High,Heart Disease,Heart Disease
